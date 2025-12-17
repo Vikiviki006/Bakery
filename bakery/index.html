@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BAKERY</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind = { config: { darkMode: 'class' } }
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <!-- Header -->
+  <header class="bg-amber-200/95 backdrop-blur-sm fixed w-full top-0 z-10 shadow-md">
+    <nav class="max-w-6xl mx-auto flex items-center justify-between px-6 py-3">
+      <div class="flex items-center gap-4">
+        <h1 class="text-orange-700 text-2xl font-extrabold tracking-tight">Sweet Treats</h1>
+        <button id="darkToggle" aria-label="Toggle dark mode" class="ml-2 p-2 rounded-md bg-white/60 dark:bg-gray-800/60 hover:bg-white dark:hover:bg-gray-700 transition">🌙</button>
+      </div>
+
+      <ul class="hidden md:flex items-center gap-6 text-gray-800 dark:text-gray-200">
+        <li><a href="#home" class="hover:text-orange-600">Home</a></li>
+        <li><a href="#menu" class="hover:text-orange-600">Menu</a></li>
+        <li><a href="#about" class="hover:text-orange-600">About</a></li>
+        <li><a href="#contact" class="hover:text-orange-600">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="relative h-[90vh] flex items-center justify-center text-center pt-16" style="background-image:url('https://source.unsplash.com/1600x800/?bakery'); background-size:cover; background-position:center;">
+    <div class="absolute inset-0 bg-amber-100/60 dark:bg-black/40"></div>
+    <div class="relative max-w-3xl mx-auto px-6">
+      <h2 class="text-4xl md:text-5xl font-extrabold text-amber-800 dark:text-amber-200 drop-shadow-md">Freshly Baked Happiness!</h2>
+      <p class="mt-4 text-lg md:text-xl text-amber-900/90 dark:text-amber-100/90">Delicious breads, cakes & pastries made with love.</p>
+      <button onclick="scrollToMenu()" class="mt-6 inline-block bg-orange-600 text-white py-3 px-6 rounded-full hover:bg-orange-500 transition">Explore Menu</button>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section id="menu" class="py-20 bg-white dark:bg-gray-900">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-3xl font-bold text-gray-800 dark:text-gray-100">Our Specialties</h2>
+      <div id="menu-items" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 mt-6"></div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-16 bg-amber-50 dark:bg-gray-800">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <h2 class="text-2xl font-semibold text-gray-800 dark:text-gray-100">About Us</h2>
+      <p class="mt-4 text-gray-700 dark:text-gray-300">We are passionate bakers bringing joy through delightful flavors. From crusty breads to creamy cakes, everything is made fresh daily.</p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-16">
+    <div class="max-w-2xl mx-auto px-6">
+      <h2 class="text-2xl font-semibold text-gray-800 dark:text-gray-100 text-center">Contact Us</h2>
+      <form id="contactForm" class="mt-6 flex flex-col gap-4">
+        <input type="text" placeholder="Your Name" required class="p-3 rounded-md border border-gray-300 dark:bg-gray-800 dark:border-gray-700 dark:text-gray-100">
+        <input type="email" placeholder="Your Email" required class="p-3 rounded-md border border-gray-300 dark:bg-gray-800 dark:border-gray-700 dark:text-gray-100">
+        <textarea placeholder="Your Message" rows="5" required class="p-3 rounded-md border border-gray-300 dark:bg-gray-800 dark:border-gray-700 dark:text-gray-100"></textarea>
+        <button type="submit" class="self-start bg-orange-600 text-white py-2 px-5 rounded-md">Send</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="bg-amber-50 dark:bg-gray-800 py-4">
+    <p class="text-center text-sm text-gray-700 dark:text-gray-300">© 2025 Sweet Treats Bakery | All Rights Reserved</p>
+  </footer>
+</body>
+</html>
